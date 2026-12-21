@@ -3,7 +3,7 @@
 
 package:
   name: r-ontologysimilarity
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f8ece7b71f5b3a5d0d2b37010584d1884391983fdd4430dee3256c96cd0ca080
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
